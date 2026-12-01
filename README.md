@@ -1,12 +1,12 @@
 <h1 align="center">Привет! Я Данила</h1>
  
 <p align="center">
-  Junior backend-разработчик из Москвы · учусь на Python-разработчика в <a href="https://practicum.yandex.ru/referrals/?ref_code=gAAAAABoMuvozoJPy6Grbzz1ke4_MM3YIFPdE_GfUWgvvcZBJh1oIgd9_VX5X2N3NtF_9owS6RlJ8k12uH8p0NYgT33lbBGqqg==&utm_source=referral&utm_medium=share&utm_campaign=friends_share">Яндекс.Практикум</a>
+  Junior backend-разработчик из Москвы · Отучился на Python-разработчика в <a href="https://practicum.yandex.ru/referrals/?ref_code=gAAAAABoMuvozoJPy6Grbzz1ke4_MM3YIFPdE_GfUWgvvcZBJh1oIgd9_VX5X2N3NtF_9owS6RlJ8k12uH8p0NYgT33lbBGqqg==&utm_source=referral&utm_medium=share&utm_campaign=friends_share">Яндекс.Практикум</a>
 </p>
  
 ### 🧑‍💻 Обо мне
  
-- 🔭 Сейчас изучаю бэкенд-разработку на Python в Яндекс.Практикуме
+- 🔭 Сейчас изучаю бэкенд-разработку
 - 💼 Совмещаю обучение с работой в другой сфере
 - 🌱 Собираю портфолио проектов, чтобы перейти в backend-разработку на постоянной основе
 ### 🛠️ Стек
